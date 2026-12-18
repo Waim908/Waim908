@@ -30,12 +30,12 @@
 
 <div align="center">
   <h2>🛠 技术栈 & 工具</h2>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch Linux" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <a href="https://www.gnu.org/software/bash/"><img src="https://cdn.simpleicons.org/gnubash/brand" alt="Bash" width="40" height="40" /></a>
+  <a href="https://www.kernel.org/"><img src="https://cdn.simpleicons.org/linux/brand" alt="Linux" width="40" height="40" /></a>
+  <a href="https://code.visualstudio.com/"><img src="https://cdn.simpleicons.org/visualstudiocode/brand" alt="VS Code" width="40" height="40" /></a>
+  <a href="https://archlinux.org/"><img src="https://cdn.simpleicons.org/archlinux/brand" alt="Arch Linux" width="40" height="40" /></a>
+  <a href="https://www.android.com/"><img src="https://cdn.simpleicons.org/android/brand" alt="Android" width="40" height="40" /></a>
+  <a href="https://git-scm.com/"><img src="https://cdn.simpleicons.org/git/brand" alt="Git" width="40" height="40" /></a>
 </div>
 
 ---
