@@ -32,9 +32,8 @@
   <h2>🛠 技术栈 & 工具</h2>
   <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" alt="Bash" /></a>
   <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" /></a>
-  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" /></a>
+  <a href="https://vscodium.com"><img src="https://skillicons.dev/icons?i=vscodium" alt="vscodium" /></a>
   <a href="https://archlinux.org/"><img src="https://skillicons.dev/icons?i=arch" alt="Arch Linux" /></a>
-  <a href="https://www.android.com/"><img src="https://skillicons.dev/icons?i=android" alt="Android" /></a>
   <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>
 </div>
 
