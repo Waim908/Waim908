@@ -30,12 +30,12 @@
 
 <div align="center">
   <h2>🛠 技术栈 & 工具</h2>
-  <a href="https://www.gnu.org/software/bash/"><img src="https://cdn.simpleicons.org/gnubash/brand" alt="Bash" width="40" height="40" /></a>
-  <a href="https://www.kernel.org/"><img src="https://cdn.simpleicons.org/linux/brand" alt="Linux" width="40" height="40" /></a>
-  <a href="https://code.visualstudio.com/"><img src="https://cdn.simpleicons.org/visualstudiocode/brand" alt="VS Code" width="40" height="40" /></a>
-  <a href="https://archlinux.org/"><img src="https://cdn.simpleicons.org/archlinux/brand" alt="Arch Linux" width="40" height="40" /></a>
-  <a href="https://www.android.com/"><img src="https://cdn.simpleicons.org/android/brand" alt="Android" width="40" height="40" /></a>
-  <a href="https://git-scm.com/"><img src="https://cdn.simpleicons.org/git/brand" alt="Git" width="40" height="40" /></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" alt="Bash" /></a>
+  <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" /></a>
+  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" /></a>
+  <a href="https://archlinux.org/"><img src="https://skillicons.dev/icons?i=arch" alt="Arch Linux" /></a>
+  <a href="https://www.android.com/"><img src="https://skillicons.dev/icons?i=android" alt="Android" /></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>
 </div>
 
 ---
